@@ -1,4 +1,4 @@
-# Smart TSP Benchmark <sup>v0.2.2</sup>
+# Smart TSP Benchmark <sup>v0.2.3</sup>
 
 ---
 
