@@ -1,4 +1,4 @@
-# Smart TSP Benchmark <sup>v0.2.3</sup>
+# Smart TSP Benchmark <sup>v1.0.0</sup>
 
 ---
 
@@ -154,11 +154,20 @@ if __name__ == '__main__':
 
 ## 📜 License & Disclaimer
 
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPLv3)**.
+BSD 3-Clause License
 
-- You are free to use, modify, and distribute this software.
-- **However, if you modify this software and run it as a hosted service (e.g., a web app), you MUST make the full source code of your modified version available to your users under the same license.**
-- The full license text can be found in the [LICENSE](https://github.com/smartlegionlab/smart-tsp-benchmark/blob/master/LICENSE) file.
+Copyright (c) 2025, Alexander Suvorov
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+    AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+    IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+    DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+    FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+    DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+    SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+    CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+    OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+    OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### ⚠️ Important Disclaimer
 
