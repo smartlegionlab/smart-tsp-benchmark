@@ -1,4 +1,4 @@
-# Copyright (©) 2025, Alexander Suvorov. All rights reserved.
+# Copyright (©) 2026, Alexander Suvorov. All rights reserved.
 import time
 from dataclasses import dataclass
 from typing import Dict, Callable, Any, Union, List

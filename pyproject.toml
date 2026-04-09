@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "smart-tsp-benchmark"
-version = "1.0.0"
+version = "1.0.1"
 description = "Smart TSP Benchmark is a professional algorithm testing infrastructure with customizable scenarios and detailed metrics."
 authors = [
-    {name = "A.A Suvorov", email = "smartlegiondev@gmail.com"}
+    {name = "AlexanderSuvorov", email = "smartlegiondev@gmail.com"}
 ]
 license = "BSD-3-Clause"
 readme = "README.md"
